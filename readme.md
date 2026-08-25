@@ -528,7 +528,8 @@ and connect or refresh the data as required.
 
 ## Author
 
-Shreeya Nepal
+Shreeya Nepal  
+
 Data Analytics Project
 
 ## Disclaimer
